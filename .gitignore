@@ -1,0 +1,15 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+__MACOSX/
+
+# Large media / datasets
+*.ppm
+*.pgm
+*.pbm
+**/Dataset_FinalExam/
+**/Q2_dataset/
